@@ -1,0 +1,817 @@
+{
+  "resource_state": 3,
+  "athlete": {
+    "id": 9693467,
+    "id_str": "9693467",
+    "resource_state": 1
+  },
+  "name": "Zwift - Race: Stage 4 - ZRacing - Watopia Islands - Crit Cross (A)",
+  "distance": 28899.5,
+  "moving_time": 2701,
+  "elapsed_time": 2747,
+  "total_elevation_gain": 76.0,
+  "type": "VirtualRide",
+  "sport_type": "VirtualRide",
+  "device_name": "Zwift",
+  "tags": [],
+  "id": 21180711858,
+  "id_str": "21180711858",
+  "start_date": "2026-11-30T19:10:26Z",
+  "start_date_local": "2026-11-30T14:10:26Z",
+  "timezone": "(GMT-05:00) America/Toronto",
+  "utc_offset": -18000.0,
+  "location_city": null,
+  "location_state": null,
+  "location_country": null,
+  "achievement_count": 2,
+  "kudos_count": 0,
+  "comment_count": 0,
+  "athlete_count": 47,
+  "photo_count": 0,
+  "map": {
+    "id": "a21180711858",
+    "polyline": "b|`fAelxy^@aFCSIOQKSCsABSFu@`@U?}EsB_@UY_@GQAS@iFBSLOPIpHARCt@]RCRFJNDR@pFITSPWHwDHSPGX?jEAXQLWBwB@SHOPIRAVDTHRNPRHpB?TDPNJPFT?TGTIPONUDyFAUAQKMQIUAUDk@CUGUg@y@ISCW@WJSd@[JS@WEUQk@GW?WV}ACWOQQMUGWAUBSHMNGRCTBl@CRWb@GREh@Ih@GRMNSH_AJSFc@Vm@j@SH}@NQHMPERATHnHDRr@d@JPZlAzApAFRIPMLEPBh@DRRd@JNNNPHRB|JBj@Ch@QdBcArGuCd@GRBPFvArAr@d@b@RnA\\b@VVb@Nf@VtAHTVd@l@p@vBpB|CnDPLd@XxBt@PLfLbIf_@bWlDbCdE|Cj@p@`@Zb@VlB~@h@Dh@Cd@KPKZ]Re@T{@f@iCPe@T_@LO\\WnIeF|@s@t@y@Va@Rc@Nc@Jg@Dg@@cDBSFSLMd@Mb@Qp@e@j@m@Rc@N}@D_ACi@Ii@We@OOQMmAg@QKMOGQESASBQHQ|@q@JOHO@SESg@o@IQAi@LoA@SK{@Oc@KMOKSES@e@H{Ap@yHhCmBl@g@FSAe@Mo@e@_CeCY_@IQESCg@Fg@Pc@dE}Eb@q@Le@BSCg@M{@?SBSHQLM^Wb@MR?PBPH^XJNFPDT?TGTKR{@nAm@~AIXq@tDAVBVLTNPjBhBp@|@Xj@HVBVAXSj@[f@yAdBkF|GQJSBU?oASS@QHIPERC`D@h@FPJNRDRAlAYRAh@DdB^j@@nGgATAh@FxCjAh@LRHLPFR@TC|CGj@Y~@c@t@y@`Ao@h@a@XmI~E]\\Ub@Qh@o@tCOj@Ud@OPOJi@Li@BSASEmCwAo@g@i@m@yJeHoWkQqSsNc@S}Ag@s@a@oC_DuCqCg@o@Ua@ISYcBGQUa@]YqBo@c@Wq@g@mAmAGU?UHyAByAA_PKQSKUAeABUDy@b@U@oFaCa@_@KSEU@yFFSPMTE|G@TCx@_@VCTHLR@X?fFKTSNYFqDJSPGV?zEKRUHqBAUBQHMPGPCRBTDPLPLJRFxB@PHLNHPBRAREPKPMLSDU@wFCQKMOGSAUDk@AWESq@kAGU?UFUr@i@DSAWESW_A?WTuAAUISOOSISES?UBQHMNGRCT@j@ATWb@GRGx@Kd@INMJQFy@HQD_@Ry@r@QFw@JQHMJGPCf@FdHBPJNl@b@HNNx@HPxAnAFPGNMLEN@d@Hb@N^VZLHPFb@@~H@bAANCl@S~AaAfGqCNE\\E^D~AtAf@^j@X~Ad@ZRJLN\\d@xBZn@p@x@nBjBjDzDt@`@vBv@PJfPbLz[tTvIlG^b@b@`@r@b@nB|@\\Dn@Cj@MXSRYTk@|@cETi@PYTS`JqFbA{@f@k@j@_ARi@Lk@Dm@@gDH[FKLGh@Md@Ul@e@TSPWL[Ny@Dm@?m@Ek@K]QYUU[Qw@YUQQSIYA[FYNSj@a@PQLW?KEYc@k@MW?g@NoAAe@Q}@MUIIKG[Gg@FWHgAh@gKjDg@Ni@FMA[GYOWSeCeCSWOYK]Aa@Fo@L[vEoFXg@H_@B_@SaB@MH]^_@d@S\\CL@NDXNTVFLH`@?PMb@aAtAg@pAOn@k@bDET?VFRJP\\`@bB~Aj@t@^z@DT@TCTQf@W`@_BhBmF|GOHQDQAsASW@QNIRCTEjD@RDPHNNFPBPAdAW`@Ab@DpAXp@D^EbGeA^@nDrAl@LJFJJFLB`@EdDKp@]z@e@v@o@p@mA~@eI|EYTSZWl@Qn@g@dC]|@UX]P_@Fa@@a@COEeCqAg@a@o@u@eJuGwl@oa@_@QcBk@o@]YYiC{CwBsBu@}@We@GSWwAGUWc@]Ya@OeAYk@[e@_@yAuAG_@L}B?kQ?OEMIMKGOCmA@]Ds@`@MDMAgF{BWSSWEME]@mFBOJKJGNClH?\\Gf@WNCN@LJHL@P@jFERMLQJSDcDHQ@OLGPCP?jECPKJQBsB?SDQJKNIRATDTHPLPRHTB|A?TBPLJPDR@TCRIPMLOHQ@{F?MCSOOa@AUBu@E[OY",
+    "resource_state": 3,
+    "summary_polyline": "b|`fAelxy^@aFMc@e@OsAB_Bh@}EsBy@u@GoGb@m@pHA|Ae@d@j@GfGk@ZwDH[j@AdFi@PwB@m@n@Bl@Xd@dCHf@TRf@Q|@e@TyFAu@_@ImB}@{BLk@p@o@]qBRmCa@_@cAEa@XKjBo@jCUb@gB\\qAbAqAX_@Z@xIdAjAZlAzApAFR]p@H|@^t@t@\\hL?bLkFjABjCxBvChA`B|EtI`JpD|A|q@je@rGjFpCvArA@v@Wn@cA|@eEf@eAzJmGrBmBfAqCRsFhCsA~@qAT}BMsAg@u@qBaA[u@Jw@hAaAJc@w@uALmCg@mBc@Qy@JkPpFy@Oo@e@cDwDI{@XkAhFoGPy@QwBLe@l@e@v@Mb@Lj@h@L|@}BxE{@nE@n@zDnEb@bA@p@o@rAeIbKe@NeBSe@JOd@AjEf@f@tB]zDf@nGgA~@DdFtBDfEa@jB}AvB}L`Ig@lA_A`Ee@v@y@XqACmCwAsM{Jal@_a@uD}AmIaJwAmEsDaB_CuBD_FA_P_@]{A@eBj@oFaCs@iA@yFXa@rHCnAc@l@DNl@?fFKTm@VqDJ[h@KnF}CJg@l@?h@`@n@lCH^XJx@_@p@aHB_@[EmBw@_BGk@`AsA_@kBRcCYc@g@Oi@B_@XKjB_@v@]nBkBb@yAfAiBh@Kx@JvHx@r@b@zAxAnAFP[l@@d@XbAd@d@hMDtKgFlAEfCtBfDrA|AtElI`J~DdBbm@xa@vIlGbAdAbD`BlA@dAa@h@eA|@cEf@cAvJeGjBgBlAuCPqFhDqBn@mBD{AQiAg@o@iB}@[m@Du@lAgALc@w@}AL}Ci@}AoAGgN~EqAV{Am@iDwDM_ATkApFwGL_ASaBJk@dAs@j@Ah@T\\d@Hr@wBjEaA`GRd@lDvD^z@B`Ai@hAmIfKs@LsASi@PMh@C~D^h@jCWfDd@bIiAtFtBJn@EdDi@lBuAhBmLrHk@hAwArFs@j@aAHq@IeCqAwAwAeJuGwl@oa@sD{AqIgJwAkEqD_B_CuBD}CEiRe@YmA@mBj@gF{Bk@k@Kk@@mFN[ZKlH?tAc@\\LJ^C~Fs@^uDJ[p@C|E]NgCDg@n@Bj@j@l@rBBf@PPd@Kz@o@XiGCc@q@@kAUu@"
+  },
+  "trainer": false,
+  "commute": false,
+  "manual": false,
+  "private": false,
+  "visibility": "everyone",
+  "flagged": false,
+  "gear_id": null,
+  "start_latlng": [
+    -11.642411,
+    166.91923
+  ],
+  "end_latlng": [
+    -11.639018,
+    166.91932
+  ],
+  "average_speed": 10.7,
+  "max_speed": 15.18,
+  "average_cadence": 80.8,
+  "average_watts": 219.1,
+  "max_watts": 878,
+  "weighted_average_watts": 245,
+  "device_watts": true,
+  "kilojoules": 591.8,
+  "has_heartrate": true,
+  "average_heartrate": 162.1,
+  "max_heartrate": 180.0,
+  "heartrate_opt_out": false,
+  "display_hide_heartrate_option": true,
+  "elev_high": 18.6,
+  "elev_low": 0.2,
+  "upload_id": 22351498832,
+  "upload_id_str": "22351498832",
+  "external_id": "zwift-activity-2283018766579187728.fit",
+  "from_accepted_tag": false,
+  "pr_count": 1,
+  "total_photo_count": 1,
+  "has_kudoed": false,
+  "suffer_score": 113.0,
+  "description": "\ud83d\uddfa\ufe0f Crit Cross in Watopia\n\ud83c\udf89 Leveled up today",
+  "calories": 580.0,
+  "perceived_exertion": null,
+  "prefer_perceived_exertion": null,
+  "segment_efforts": [
+    {
+      "id": 3562573748634945626,
+      "resource_state": 2,
+      "name": "Crit Cross",
+      "activity": {
+        "id": 21180711858,
+        "id_str": "21180711858",
+        "visibility": "everyone",
+        "resource_state": 1
+      },
+      "athlete": {
+        "id": 9693467,
+        "id_str": "9693467",
+        "resource_state": 1
+      },
+      "elapsed_time": 1123,
+      "moving_time": 1123,
+      "start_date": "2026-11-30T19:12:51Z",
+      "start_date_local": "2026-11-30T14:12:51Z",
+      "distance": 13471.4,
+      "start_index": 145,
+      "end_index": 1268,
+      "average_cadence": 84.9,
+      "device_watts": true,
+      "average_watts": 251.9,
+      "average_heartrate": 167.3,
+      "max_heartrate": 180.0,
+      "segment": {
+        "id": 42381269,
+        "resource_state": 2,
+        "name": "Crit Cross",
+        "activity_type": "VirtualRide",
+        "distance": 13471.4,
+        "average_grade": 0.0,
+        "maximum_grade": 4.3,
+        "elevation_high": 18.6,
+        "elevation_low": 0.2,
+        "start_latlng": [
+          -11.640054,
+          166.918416
+        ],
+        "end_latlng": [
+          -11.640052,
+          166.918416
+        ],
+        "elevation_profile": null,
+        "elevation_profiles": null,
+        "climb_category": 0,
+        "city": null,
+        "state": "Temotu",
+        "country": "Solomon Islands",
+        "private": false,
+        "hazardous": false,
+        "starred": false
+      },
+      "pr_rank": 1,
+      "achievements": [
+        {
+          "type_id": 3,
+          "type": "pr",
+          "rank": 1
+        }
+      ],
+      "visibility": "everyone",
+      "kom_rank": null,
+      "hidden": false
+    },
+    {
+      "id": 3562573748636332122,
+      "resource_state": 2,
+      "name": "Crit Cross",
+      "activity": {
+        "id": 21180711858,
+        "id_str": "21180711858",
+        "visibility": "everyone",
+        "resource_state": 1
+      },
+      "athlete": {
+        "id": 9693467,
+        "id_str": "9693467",
+        "resource_state": 1
+      },
+      "elapsed_time": 1402,
+      "moving_time": 1402,
+      "start_date": "2026-11-30T19:31:34Z",
+      "start_date_local": "2026-11-30T14:31:34Z",
+      "distance": 13471.4,
+      "start_index": 1268,
+      "end_index": 2670,
+      "average_cadence": 76.9,
+      "device_watts": true,
+      "average_watts": 194.4,
+      "average_heartrate": 158.4,
+      "max_heartrate": 176.0,
+      "segment": {
+        "id": 42381269,
+        "resource_state": 2,
+        "name": "Crit Cross",
+        "activity_type": "VirtualRide",
+        "distance": 13471.4,
+        "average_grade": 0.0,
+        "maximum_grade": 4.3,
+        "elevation_high": 18.6,
+        "elevation_low": 0.2,
+        "start_latlng": [
+          -11.640054,
+          166.918416
+        ],
+        "end_latlng": [
+          -11.640052,
+          166.918416
+        ],
+        "elevation_profile": null,
+        "elevation_profiles": null,
+        "climb_category": 0,
+        "city": null,
+        "state": "Temotu",
+        "country": "Solomon Islands",
+        "private": false,
+        "hazardous": false,
+        "starred": false
+      },
+      "pr_rank": 2,
+      "achievements": [
+        {
+          "type_id": 3,
+          "type": "pr",
+          "rank": 2
+        }
+      ],
+      "visibility": "everyone",
+      "kom_rank": null,
+      "hidden": false
+    }
+  ],
+  "splits_metric": [
+    {
+      "distance": 1006.9,
+      "elapsed_time": 88,
+      "elevation_difference": -3.8,
+      "moving_time": 88,
+      "split": 1,
+      "average_speed": 11.44,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 154.72727272727272,
+      "pace_zone": 0
+    },
+    {
+      "distance": 998.0,
+      "elapsed_time": 76,
+      "elevation_difference": -1.6,
+      "moving_time": 76,
+      "split": 2,
+      "average_speed": 13.13,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 161.1184210526316,
+      "pace_zone": 0
+    },
+    {
+      "distance": 998.0,
+      "elapsed_time": 82,
+      "elevation_difference": 6.2,
+      "moving_time": 82,
+      "split": 3,
+      "average_speed": 12.17,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 171.4390243902439,
+      "pace_zone": 0
+    },
+    {
+      "distance": 997.1,
+      "elapsed_time": 84,
+      "elevation_difference": -3.0,
+      "moving_time": 84,
+      "split": 4,
+      "average_speed": 11.87,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 172.39285714285714,
+      "pace_zone": 0
+    },
+    {
+      "distance": 1002.5,
+      "elapsed_time": 82,
+      "elevation_difference": -3.0,
+      "moving_time": 82,
+      "split": 5,
+      "average_speed": 12.23,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 160.8780487804878,
+      "pace_zone": 0
+    },
+    {
+      "distance": 998.9,
+      "elapsed_time": 81,
+      "elevation_difference": 0.0,
+      "moving_time": 81,
+      "split": 6,
+      "average_speed": 12.33,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 162.46913580246914,
+      "pace_zone": 0
+    },
+    {
+      "distance": 1006.1,
+      "elapsed_time": 90,
+      "elevation_difference": -0.2,
+      "moving_time": 90,
+      "split": 7,
+      "average_speed": 11.18,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 160.96666666666667,
+      "pace_zone": 0
+    },
+    {
+      "distance": 1000.8,
+      "elapsed_time": 89,
+      "elevation_difference": 17.4,
+      "moving_time": 89,
+      "split": 8,
+      "average_speed": 11.24,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 174.12359550561797,
+      "pace_zone": 0
+    },
+    {
+      "distance": 1001.1,
+      "elapsed_time": 82,
+      "elevation_difference": -14.0,
+      "moving_time": 82,
+      "split": 9,
+      "average_speed": 12.21,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 171.0121951219512,
+      "pace_zone": 0
+    },
+    {
+      "distance": 993.1,
+      "elapsed_time": 84,
+      "elevation_difference": -3.4,
+      "moving_time": 84,
+      "split": 10,
+      "average_speed": 11.82,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 154.0952380952381,
+      "pace_zone": 0
+    },
+    {
+      "distance": 997.8,
+      "elapsed_time": 83,
+      "elevation_difference": 0.2,
+      "moving_time": 83,
+      "split": 11,
+      "average_speed": 12.02,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 160.04819277108433,
+      "pace_zone": 0
+    },
+    {
+      "distance": 1010.4,
+      "elapsed_time": 82,
+      "elevation_difference": 0.0,
+      "moving_time": 82,
+      "split": 12,
+      "average_speed": 12.32,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 169.20731707317074,
+      "pace_zone": 0
+    },
+    {
+      "distance": 994.3,
+      "elapsed_time": 86,
+      "elevation_difference": 4.4,
+      "moving_time": 86,
+      "split": 13,
+      "average_speed": 11.56,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 168.37209302325581,
+      "pace_zone": 0
+    },
+    {
+      "distance": 1000.2,
+      "elapsed_time": 81,
+      "elevation_difference": 1.6,
+      "moving_time": 81,
+      "split": 14,
+      "average_speed": 12.35,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 175.07407407407408,
+      "pace_zone": 0
+    },
+    {
+      "distance": 997.5,
+      "elapsed_time": 77,
+      "elevation_difference": -6.6,
+      "moving_time": 77,
+      "split": 15,
+      "average_speed": 12.95,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 175.80519480519482,
+      "pace_zone": 0
+    },
+    {
+      "distance": 1007.4,
+      "elapsed_time": 85,
+      "elevation_difference": 6.0,
+      "moving_time": 85,
+      "split": 16,
+      "average_speed": 11.85,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 171.6705882352941,
+      "pace_zone": 0
+    },
+    {
+      "distance": 996.7,
+      "elapsed_time": 95,
+      "elevation_difference": -0.2,
+      "moving_time": 95,
+      "split": 17,
+      "average_speed": 10.49,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 174.93684210526317,
+      "pace_zone": 0
+    },
+    {
+      "distance": 997.6,
+      "elapsed_time": 97,
+      "elevation_difference": -5.2,
+      "moving_time": 97,
+      "split": 18,
+      "average_speed": 10.28,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 161.94845360824743,
+      "pace_zone": 0
+    },
+    {
+      "distance": 1003.4,
+      "elapsed_time": 107,
+      "elevation_difference": 0.0,
+      "moving_time": 107,
+      "split": 19,
+      "average_speed": 9.38,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 163.2710280373832,
+      "pace_zone": 0
+    },
+    {
+      "distance": 994.5,
+      "elapsed_time": 115,
+      "elevation_difference": 0.0,
+      "moving_time": 115,
+      "split": 20,
+      "average_speed": 8.65,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 151.01739130434783,
+      "pace_zone": 0
+    },
+    {
+      "distance": 1000.1,
+      "elapsed_time": 126,
+      "elevation_difference": 14.6,
+      "moving_time": 126,
+      "split": 21,
+      "average_speed": 7.94,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 153.23015873015873,
+      "pace_zone": 0
+    },
+    {
+      "distance": 1003.7,
+      "elapsed_time": 119,
+      "elevation_difference": 2.0,
+      "moving_time": 119,
+      "split": 22,
+      "average_speed": 8.43,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 161.41176470588235,
+      "pace_zone": 0
+    },
+    {
+      "distance": 996.9,
+      "elapsed_time": 87,
+      "elevation_difference": -15.2,
+      "moving_time": 87,
+      "split": 23,
+      "average_speed": 11.46,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 145.49425287356323,
+      "pace_zone": 0
+    },
+    {
+      "distance": 997.7,
+      "elapsed_time": 104,
+      "elevation_difference": -1.4,
+      "moving_time": 104,
+      "split": 24,
+      "average_speed": 9.59,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 155.96153846153845,
+      "pace_zone": 0
+    },
+    {
+      "distance": 1001.0,
+      "elapsed_time": 105,
+      "elevation_difference": 0.0,
+      "moving_time": 105,
+      "split": 25,
+      "average_speed": 9.53,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 155.42857142857142,
+      "pace_zone": 0
+    },
+    {
+      "distance": 1003.8,
+      "elapsed_time": 107,
+      "elevation_difference": 0.0,
+      "moving_time": 107,
+      "split": 26,
+      "average_speed": 9.38,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 154.6355140186916,
+      "pace_zone": 0
+    },
+    {
+      "distance": 999.6,
+      "elapsed_time": 101,
+      "elevation_difference": 5.2,
+      "moving_time": 101,
+      "split": 27,
+      "average_speed": 9.9,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 167.4257425742574,
+      "pace_zone": 0
+    },
+    {
+      "distance": 1000.3,
+      "elapsed_time": 112,
+      "elevation_difference": -5.2,
+      "moving_time": 112,
+      "split": 28,
+      "average_speed": 8.93,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 153.55357142857142,
+      "pace_zone": 0
+    },
+    {
+      "distance": 894.1,
+      "elapsed_time": 140,
+      "elevation_difference": -0.4,
+      "moving_time": 94,
+      "split": 29,
+      "average_speed": 9.51,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 154.51063829787233,
+      "pace_zone": 0
+    }
+  ],
+  "splits_standard": [
+    {
+      "distance": 1617.6,
+      "elapsed_time": 133,
+      "elevation_difference": -6.0,
+      "moving_time": 133,
+      "split": 1,
+      "average_speed": 12.16,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 156.42857142857142,
+      "pace_zone": 0
+    },
+    {
+      "distance": 1603.5,
+      "elapsed_time": 132,
+      "elevation_difference": 9.2,
+      "moving_time": 132,
+      "split": 2,
+      "average_speed": 12.15,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 169.6439393939394,
+      "pace_zone": 0
+    },
+    {
+      "distance": 1614.0,
+      "elapsed_time": 133,
+      "elevation_difference": -8.4,
+      "moving_time": 133,
+      "split": 3,
+      "average_speed": 12.14,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 166.57894736842104,
+      "pace_zone": 0
+    },
+    {
+      "distance": 1603.3,
+      "elapsed_time": 135,
+      "elevation_difference": 0.0,
+      "moving_time": 135,
+      "split": 4,
+      "average_speed": 11.88,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 162.17037037037036,
+      "pace_zone": 0
+    },
+    {
+      "distance": 1615.0,
+      "elapsed_time": 143,
+      "elevation_difference": 17.2,
+      "moving_time": 143,
+      "split": 5,
+      "average_speed": 11.29,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 169.25174825174824,
+      "pace_zone": 0
+    },
+    {
+      "distance": 1609.9,
+      "elapsed_time": 133,
+      "elevation_difference": -15.8,
+      "moving_time": 133,
+      "split": 6,
+      "average_speed": 12.1,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 163.9699248120301,
+      "pace_zone": 0
+    },
+    {
+      "distance": 1613.0,
+      "elapsed_time": 136,
+      "elevation_difference": -1.4,
+      "moving_time": 136,
+      "split": 7,
+      "average_speed": 11.86,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 159.75,
+      "pace_zone": 0
+    },
+    {
+      "distance": 1605.2,
+      "elapsed_time": 133,
+      "elevation_difference": 2.6,
+      "moving_time": 133,
+      "split": 8,
+      "average_speed": 12.07,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 169.18045112781954,
+      "pace_zone": 0
+    },
+    {
+      "distance": 1610.0,
+      "elapsed_time": 130,
+      "elevation_difference": -1.6,
+      "moving_time": 130,
+      "split": 9,
+      "average_speed": 12.38,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 174.9,
+      "pace_zone": 0
+    },
+    {
+      "distance": 1603.9,
+      "elapsed_time": 132,
+      "elevation_difference": 4.8,
+      "moving_time": 132,
+      "split": 10,
+      "average_speed": 12.15,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 172.96969696969697,
+      "pace_zone": 0
+    },
+    {
+      "distance": 1613.0,
+      "elapsed_time": 159,
+      "elevation_difference": -5.8,
+      "moving_time": 159,
+      "split": 11,
+      "average_speed": 10.14,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 169.51572327044025,
+      "pace_zone": 0
+    },
+    {
+      "distance": 1609.8,
+      "elapsed_time": 167,
+      "elevation_difference": 0.0,
+      "moving_time": 167,
+      "split": 12,
+      "average_speed": 9.64,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 160.36526946107784,
+      "pace_zone": 0
+    },
+    {
+      "distance": 1608.7,
+      "elapsed_time": 196,
+      "elevation_difference": 13.2,
+      "moving_time": 196,
+      "split": 13,
+      "average_speed": 8.21,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 151.53571428571428,
+      "pace_zone": 0
+    },
+    {
+      "distance": 1604.4,
+      "elapsed_time": 172,
+      "elevation_difference": -11.0,
+      "moving_time": 172,
+      "split": 14,
+      "average_speed": 9.33,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 158.31976744186048,
+      "pace_zone": 0
+    },
+    {
+      "distance": 1611.8,
+      "elapsed_time": 163,
+      "elevation_difference": -2.2,
+      "moving_time": 163,
+      "split": 15,
+      "average_speed": 9.89,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 152.11042944785277,
+      "pace_zone": 0
+    },
+    {
+      "distance": 1615.2,
+      "elapsed_time": 171,
+      "elevation_difference": 0.0,
+      "moving_time": 171,
+      "split": 16,
+      "average_speed": 9.45,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 155.19883040935673,
+      "pace_zone": 0
+    },
+    {
+      "distance": 1601.4,
+      "elapsed_time": 168,
+      "elevation_difference": 5.8,
+      "moving_time": 168,
+      "split": 17,
+      "average_speed": 9.53,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 164.03571428571428,
+      "pace_zone": 0
+    },
+    {
+      "distance": 1539.8,
+      "elapsed_time": 211,
+      "elevation_difference": -6.2,
+      "moving_time": 165,
+      "split": 18,
+      "average_speed": 9.33,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 152.1090909090909,
+      "pace_zone": 0
+    }
+  ],
+  "laps": [
+    {
+      "id": 75546447036,
+      "resource_state": 2,
+      "name": "Lap 0",
+      "activity": {
+        "id": 21180711858,
+        "id_str": "21180711858",
+        "visibility": "everyone",
+        "resource_state": 1
+      },
+      "athlete": {
+        "id": 9693467,
+        "id_str": "9693467",
+        "resource_state": 1
+      },
+      "elapsed_time": 2747,
+      "moving_time": 2748,
+      "start_date": "2026-11-30T19:10:26Z",
+      "start_date_local": "2026-11-30T14:10:26Z",
+      "distance": 28899.5,
+      "average_speed": 10.52,
+      "max_speed": 15.18,
+      "lap_index": 0,
+      "split": 0,
+      "start_index": 0,
+      "end_index": 2747,
+      "total_elevation_gain": 66.4,
+      "average_cadence": 80.8,
+      "device_watts": true,
+      "average_watts": 219.1,
+      "average_heartrate": 162.1,
+      "max_heartrate": 180.0
+    }
+  ],
+  "photos": {
+    "primary": {
+      "unique_id": "936fe4a7-2e09-4338-8376-409484b86796",
+      "urls": {
+        "600": "https://dgtzuqphqg23d.cloudfront.net/SHGV9jRkxDfUht3Q7Qo1oHbxTgI7uffMFs_RF9LQi5s-768x432.jpg",
+        "100": "https://dgtzuqphqg23d.cloudfront.net/SHGV9jRkxDfUht3Q7Qo1oHbxTgI7uffMFs_RF9LQi5s-128x72.jpg"
+      },
+      "source": 1,
+      "media_type": 1
+    },
+    "use_primary_photo": true,
+    "count": 1
+  },
+  "stats_visibility": [
+    {
+      "type": "heart_rate",
+      "visibility": "everyone"
+    },
+    {
+      "type": "pace",
+      "visibility": "everyone"
+    },
+    {
+      "type": "power",
+      "visibility": "everyone"
+    },
+    {
+      "type": "speed",
+      "visibility": "everyone"
+    },
+    {
+      "type": "calories",
+      "visibility": "everyone"
+    },
+    {
+      "type": "weight_lifted",
+      "visibility": "everyone"
+    }
+  ],
+  "hide_from_home": false,
+  "sport_image_visibility": "everyone",
+  "embed_token": "93c72445148f6eb068cb9193da2e94fd0970091a",
+  "available_zones": [
+    "heartrate",
+    "power"
+  ]
+}

@@ -8755,5 +8755,26 @@
     "normalized_power": 267.86922885613905,
     "tss": 40.97060462060734,
     "source": "cache"
+  },
+  {
+    "activity_id": 21180711858,
+    "date": "2026-11-30",
+    "name": "Zwift - Race: Stage 4 - ZRacing - Watopia Islands - Crit Cross (A)",
+    "device_name": "Zwift",
+    "external_id": "zwift-activity-2283018766579187728.fit",
+    "display_name": "2026-11-30 - Zwift - Race: Stage 4 - ZRacing - Watopia Islands - Crit Cross (A)",
+    "curve": [
+      660.5333333333333,
+      488.6333333333333,
+      431.55,
+      338.43333333333334,
+      278.48333333333335,
+      269.65166666666664,
+      255.05416666666667
+    ],
+    "moving_time": 2701.0,
+    "normalized_power": 256.99678117783935,
+    "tss": 55.059839596331926,
+    "source": "cache"
   }
 ]
