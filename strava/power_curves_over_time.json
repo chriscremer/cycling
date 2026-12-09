@@ -8776,5 +8776,26 @@
     "normalized_power": 256.99678117783935,
     "tss": 55.059839596331926,
     "source": "cache"
+  },
+  {
+    "activity_id": 21291729118,
+    "date": "2026-12-09",
+    "name": "Zwift - Race: Stage 1 - ZRacing - Halo Series - WhatYumeziWe'reLost? (A)",
+    "device_name": "Zwift",
+    "external_id": "zwift-activity-2289662025867018288.fit",
+    "display_name": "2026-12-09 - Zwift - Race: Stage 1 - ZRacing - Halo Series - WhatYumeziWe'reLost? (A)",
+    "curve": [
+      497.3333333333333,
+      424.06666666666666,
+      371.9,
+      337.625,
+      297.79333333333335,
+      281.33166666666665,
+      259.8258333333333
+    ],
+    "moving_time": 1951.0,
+    "normalized_power": 270.0699609287383,
+    "tss": 43.92025190928827,
+    "source": "cache"
   }
 ]
