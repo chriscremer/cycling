@@ -8797,5 +8797,26 @@
     "normalized_power": 270.0699609287383,
     "tss": 43.92025190928827,
     "source": "cache"
+  },
+  {
+    "activity_id": 21314925049,
+    "date": "2026-12-11",
+    "name": "Zwift - Race: Stage 1 - Zwift Crit Club - Lightning Lap (B)",
+    "device_name": "Zwift",
+    "external_id": "zwift-activity-2291216981329788976.fit",
+    "display_name": "2026-12-11 - Zwift - Race: Stage 1 - Zwift Crit Club - Lightning Lap (B)",
+    "curve": [
+      660.0666666666667,
+      548.1666666666666,
+      388.43333333333334,
+      350.525,
+      290.74,
+      273.5183333333333,
+      252.62333333333333
+    ],
+    "moving_time": 2239.0,
+    "normalized_power": 280.4715498361091,
+    "tss": 54.36090923113059,
+    "source": "cache"
   }
 ]
