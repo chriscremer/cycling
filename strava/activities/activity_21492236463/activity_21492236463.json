@@ -1,0 +1,1090 @@
+{
+  "resource_state": 3,
+  "athlete": {
+    "id": 9693467,
+    "id_str": "9693467",
+    "resource_state": 1
+  },
+  "name": "Zwift - Race: Stage 3 - ZRacing - Halo Series - Crepe Escape (A)",
+  "distance": 19796.7,
+  "moving_time": 2022,
+  "elapsed_time": 2022,
+  "total_elevation_gain": 123.0,
+  "type": "VirtualRide",
+  "sport_type": "VirtualRide",
+  "device_name": "Zwift",
+  "tags": [],
+  "id": 21492236463,
+  "id_str": "21492236463",
+  "start_date": "2026-12-28T02:10:22Z",
+  "start_date_local": "2026-12-27T21:10:22Z",
+  "timezone": "(GMT-05:00) America/Toronto",
+  "utc_offset": -18000.0,
+  "location_city": null,
+  "location_state": null,
+  "location_country": null,
+  "achievement_count": 2,
+  "kudos_count": 1,
+  "comment_count": 0,
+  "athlete_count": 4,
+  "photo_count": 0,
+  "map": {
+    "id": "a21492236463",
+    "polyline": "gigiHe~bMwAKMMKS?YBYnJ}b@JULQPGPCd@@b@D~Cl@P?NGLQPo@`@_BjAyFhFoUrF_WA[ISm@g@sEsC}EgDa@QOAOBMHMNQj@iBtIiDjOsEfTGt@@v@WbE?v@DZHVf@|@z@hAVl@DX@ZQpA_H~ZeW~jAsK|e@_BlGKNMH]N[TY^Qh@Gn@AV@XJn@Pf@ZZNH`@B`@I\\YTe@FUHq@?[Gq@YaBAYHq@pEqRpEmSnJqc@lEqR~C_OnAsF~Ho^JSNONGPAt@DfBZxARPGLO\\gA^aBr@mDzEcTzFwWTmAC[MQm@g@_F{CyEeDSIU?SHQRUt@qAjGgKne@Mp@AXApAMlBOn@MPODQGkMeIOSG[MwAGYMSsAu@eBy@c@MQ@QJKRGVa@zBCXBZFVJTLNbBfAJRDXCXITMP}MnIsIrFyAdA}@~@yArB_S|ViAhAq@~@QHQGMUu@yBKUQMQAcDFSCMQEYIsAKgDIu@iDgYaB{OmB}OWyC]wAc@qAeAyBqA}BIQCU@WDUl@cBb@eBl@sCb@mC@YGYKS]_@KSW}BISMG]Ds@VMAIEy@w@qAyAe@]UGS@KDQR}@dBUZUPYBUC[Kw@]k@]g@i@ISGU?WFk@p@qCLy@DqA@cCFaAXeA`AaCJc@D[@k@Gk@K[Wg@EOAe@Dy@h@cEJi@HQHQNINCPBt@PPAPMJWF[D}@?}@IsDIu@GYWk@MO_@[eB{@yA_@QCe@@e@JoAb@_C|@UNQTMZG^u@|G{@vGW|BG~@C|@?~@d@nN@v@CfCFlAPn@HRZ`@^XpAx@dAv@bEpCbA`AxAhB`ClDbElHN\\V~@Zv@jAtBx@zAXp@F\\PtB^fCtBpQdBfPhDfYb@|DRlCRzAf@nIDXLPN?NKxJcMjBgCnB_CrLkO`AqANQt@m@Zg@NOfBmAvLyHrBmArFkDtBoANMf@w@P?PH~MxIr@t@tApB^r@J^@b@Eb@Q`AwKpf@",
+    "resource_state": 3,
+    "summary_polyline": "gigiHe~bMwAKMMKS?YBYnJ}b@JULQPGPCd@@b@D~Cl@P?NGLQPo@`@_BjAyFhFoUrF_WA[ISm@g@sEsC}EgDa@QOAOBMHMNQj@iBtIiDjOsEfTGt@@v@WbE?v@DZHVf@|@z@hAVl@DX@ZQpA_H~ZeW~jAsK|e@_BlGKNMH]N[TY^Qh@Gn@AV@XJn@Pf@ZZNH`@B`@I\\YTe@FUHq@?[Gq@YaBAYHq@pEqRpEmSnJqc@lEqR~C_OnAsF~Ho^JSNONGPAt@DfBZxARPGLO\\gA^aBr@mDzEcTzFwWTmAC[MQm@g@_F{CyEeDSIU?SHQRUt@qAjGgKne@Mp@AXApAMlBOn@MPODQGkMeIOSG[MwAGYMSsAu@eBy@c@MQ@QJKRGVa@zBCXBZFVJTLNbBfAJRDXCXITMP}MnIsIrFyAdA}@~@yArB_S|ViAhAq@~@QHQGMUu@yBKUQMQAcDFSCMQEYIsAKgDIu@iDgYaB{OmB}OWyC]wAc@qAeAyBqA}BIQCU@WDUl@cBb@eBl@sCb@mC@YGYKS]_@KSW}BISMG]Ds@VMAIEy@w@qAyAe@]UGS@KDQR}@dBUZUPYBUC[Kw@]k@]g@i@ISGU?WFk@p@qCLy@DqA@cCFaAXeA`AaCJc@D[@k@Gk@K[Wg@EOAe@Dy@h@cEJi@HQHQNINCPBt@PPAPMJWF[D}@?}@IsDIu@GYWk@MO_@[eB{@yA_@QCe@@QBcBj@_C|@UNQTMZG^u@|G{@vGW|BG~@C|@?~@d@nN@v@CfCFlAPn@HRZ`@^XpAx@dAv@bEpCbA`AxAhB`ClDbElHN\\V~@Zv@jAtBx@zAXp@F\\PtB^fCtBpQdBfPhDfYb@|DRlCRzAf@nIDXLPN?NKxJcMjBgCnB_CrLkO`AqANQt@m@Zg@NOfBmAvLyHrBmArFkDtBoANMf@w@P?PH~MxIr@t@tApB^r@J^@b@Eb@Q`AwKpf@"
+  },
+  "trainer": false,
+  "commute": false,
+  "manual": false,
+  "private": false,
+  "visibility": "everyone",
+  "flagged": false,
+  "gear_id": null,
+  "start_latlng": [
+    48.866925,
+    2.314111
+  ],
+  "end_latlng": [
+    48.867916,
+    2.313811
+  ],
+  "average_speed": 9.791,
+  "max_speed": 16.12,
+  "average_cadence": 78.6,
+  "average_watts": 211.9,
+  "max_watts": 827,
+  "weighted_average_watts": 233,
+  "device_watts": true,
+  "kilojoules": 428.5,
+  "has_heartrate": true,
+  "average_heartrate": 159.1,
+  "max_heartrate": 182.0,
+  "heartrate_opt_out": false,
+  "display_hide_heartrate_option": true,
+  "elev_high": 112.4,
+  "elev_low": 41.4,
+  "upload_id": 22667974704,
+  "upload_id_str": "22667974704",
+  "external_id": "zwift-activity-2302795719968374832.fit",
+  "from_accepted_tag": false,
+  "pr_count": 1,
+  "total_photo_count": 1,
+  "has_kudoed": false,
+  "suffer_score": 77.0,
+  "description": "\ud83d\uddfa\ufe0f Cr\u00eape Escape in Paris",
+  "calories": 434.0,
+  "perceived_exertion": null,
+  "prefer_perceived_exertion": null,
+  "segment_efforts": [
+    {
+      "id": 3572460858540939702,
+      "resource_state": 2,
+      "name": "Champs-\u00c9lys\u00e9es Lead-In from Start Pens",
+      "activity": {
+        "id": 21492236463,
+        "id_str": "21492236463",
+        "visibility": "everyone",
+        "resource_state": 1
+      },
+      "athlete": {
+        "id": 9693467,
+        "id_str": "9693467",
+        "resource_state": 1
+      },
+      "elapsed_time": 312,
+      "moving_time": 312,
+      "start_date": "2026-12-28T02:10:24Z",
+      "start_date_local": "2026-12-27T21:10:24Z",
+      "distance": 3175.8,
+      "start_index": 2,
+      "end_index": 314,
+      "average_cadence": 77.6,
+      "device_watts": true,
+      "average_watts": 191.8,
+      "average_heartrate": 143.6,
+      "max_heartrate": 152.0,
+      "segment": {
+        "id": 24710513,
+        "resource_state": 2,
+        "name": "Champs-\u00c9lys\u00e9es Lead-In from Start Pens",
+        "activity_type": "VirtualRide",
+        "distance": 3175.8,
+        "average_grade": 0.0,
+        "maximum_grade": 6.4,
+        "elevation_high": 48.4,
+        "elevation_low": 41.4,
+        "start_latlng": [
+          48.867016,
+          2.314126
+        ],
+        "end_latlng": [
+          48.867177,
+          2.316148
+        ],
+        "elevation_profile": null,
+        "elevation_profiles": null,
+        "climb_category": 0,
+        "city": "Paris",
+        "state": "\u00cele-de-France",
+        "country": "France",
+        "private": false,
+        "hazardous": false,
+        "starred": false
+      },
+      "pr_rank": null,
+      "achievements": [],
+      "visibility": "everyone",
+      "kom_rank": null,
+      "hidden": false
+    },
+    {
+      "id": 3572460858540698038,
+      "resource_state": 2,
+      "name": "Cr\u00eape Escape",
+      "activity": {
+        "id": 21492236463,
+        "id_str": "21492236463",
+        "visibility": "everyone",
+        "resource_state": 1
+      },
+      "athlete": {
+        "id": 9693467,
+        "id_str": "9693467",
+        "resource_state": 1
+      },
+      "elapsed_time": 1670,
+      "moving_time": 1670,
+      "start_date": "2026-12-28T02:15:36Z",
+      "start_date_local": "2026-12-27T21:15:36Z",
+      "distance": 16417.1,
+      "start_index": 314,
+      "end_index": 1984,
+      "average_cadence": 78.8,
+      "device_watts": true,
+      "average_watts": 219.6,
+      "average_heartrate": 161.8,
+      "max_heartrate": 182.0,
+      "segment": {
+        "id": 41606209,
+        "resource_state": 2,
+        "name": "Cr\u00eape Escape",
+        "activity_type": "VirtualRide",
+        "distance": 16417.1,
+        "average_grade": 0.0,
+        "maximum_grade": 8.7,
+        "elevation_high": 112.4,
+        "elevation_low": 41.4,
+        "start_latlng": [
+          48.867171,
+          2.316144
+        ],
+        "end_latlng": [
+          48.867177,
+          2.316144
+        ],
+        "elevation_profile": null,
+        "elevation_profiles": null,
+        "climb_category": 0,
+        "city": "Paris",
+        "state": "Paris",
+        "country": "France",
+        "private": false,
+        "hazardous": false,
+        "starred": false
+      },
+      "pr_rank": 2,
+      "achievements": [
+        {
+          "type_id": 3,
+          "type": "pr",
+          "rank": 2
+        }
+      ],
+      "visibility": "everyone",
+      "kom_rank": null,
+      "hidden": false
+    },
+    {
+      "id": 3572460858543653302,
+      "resource_state": 2,
+      "name": "Paris last hill",
+      "activity": {
+        "id": 21492236463,
+        "id_str": "21492236463",
+        "visibility": "everyone",
+        "resource_state": 1
+      },
+      "athlete": {
+        "id": 9693467,
+        "id_str": "9693467",
+        "resource_state": 1
+      },
+      "elapsed_time": 130,
+      "moving_time": 130,
+      "start_date": "2026-12-28T02:16:12Z",
+      "start_date_local": "2026-12-27T21:16:12Z",
+      "distance": 1056.2,
+      "start_index": 350,
+      "end_index": 480,
+      "average_cadence": 80.2,
+      "device_watts": true,
+      "average_watts": 251.4,
+      "average_heartrate": 158.4,
+      "max_heartrate": 166.0,
+      "segment": {
+        "id": 32886954,
+        "resource_state": 2,
+        "name": "Paris last hill",
+        "activity_type": "VirtualRide",
+        "distance": 1056.2,
+        "average_grade": 1.7,
+        "maximum_grade": 3.7,
+        "elevation_high": 50.8,
+        "elevation_low": 33.0,
+        "start_latlng": [
+          48.868513,
+          2.311854
+        ],
+        "end_latlng": [
+          48.872596,
+          2.298845
+        ],
+        "elevation_profile": null,
+        "elevation_profiles": null,
+        "climb_category": 0,
+        "city": "Paris",
+        "state": "\u00cele-de-France",
+        "country": "France",
+        "private": false,
+        "hazardous": false,
+        "starred": false
+      },
+      "pr_rank": null,
+      "achievements": [],
+      "visibility": "everyone",
+      "kom_rank": null,
+      "hidden": false
+    },
+    {
+      "id": 3572460858541113782,
+      "resource_state": 2,
+      "name": "Champs-\u00c9lys\u00e9es Sprint",
+      "activity": {
+        "id": 21492236463,
+        "id_str": "21492236463",
+        "visibility": "everyone",
+        "resource_state": 1
+      },
+      "athlete": {
+        "id": 9693467,
+        "id_str": "9693467",
+        "resource_state": 1
+      },
+      "elapsed_time": 21,
+      "moving_time": 21,
+      "start_date": "2026-12-28T02:17:52Z",
+      "start_date_local": "2026-12-27T21:17:52Z",
+      "distance": 151.4,
+      "start_index": 450,
+      "end_index": 471,
+      "average_cadence": 80.5,
+      "device_watts": true,
+      "average_watts": 275.5,
+      "average_heartrate": 165.0,
+      "max_heartrate": 166.0,
+      "segment": {
+        "id": 38169117,
+        "resource_state": 2,
+        "name": "Champs-\u00c9lys\u00e9es Sprint",
+        "activity_type": "VirtualRide",
+        "distance": 151.4,
+        "average_grade": 3.3,
+        "maximum_grade": 4.9,
+        "elevation_high": 68.6,
+        "elevation_low": 63.6,
+        "start_latlng": [
+          48.871812,
+          2.301604
+        ],
+        "end_latlng": [
+          48.872407,
+          2.299745
+        ],
+        "elevation_profile": null,
+        "elevation_profiles": null,
+        "climb_category": 0,
+        "city": "Paris",
+        "state": "Paris",
+        "country": "France",
+        "private": false,
+        "hazardous": false,
+        "starred": false
+      },
+      "pr_rank": null,
+      "achievements": [],
+      "visibility": "everyone",
+      "kom_rank": null,
+      "hidden": false
+    },
+    {
+      "id": 3572460858541724086,
+      "resource_state": 2,
+      "name": "Lutece Express Sprint",
+      "activity": {
+        "id": 21492236463,
+        "id_str": "21492236463",
+        "visibility": "everyone",
+        "resource_state": 1
+      },
+      "athlete": {
+        "id": 9693467,
+        "id_str": "9693467",
+        "resource_state": 1
+      },
+      "elapsed_time": 22,
+      "moving_time": 22,
+      "start_date": "2026-12-28T02:19:37Z",
+      "start_date_local": "2026-12-27T21:19:37Z",
+      "distance": 232.0,
+      "start_index": 555,
+      "end_index": 577,
+      "average_cadence": 75.9,
+      "device_watts": true,
+      "average_watts": 166.7,
+      "average_heartrate": 152.1,
+      "max_heartrate": 153.0,
+      "segment": {
+        "id": 38169108,
+        "resource_state": 2,
+        "name": "Lutece Express Sprint",
+        "activity_type": "VirtualRide",
+        "distance": 232.0,
+        "average_grade": -0.9,
+        "maximum_grade": 0.0,
+        "elevation_high": 70.8,
+        "elevation_low": 68.6,
+        "start_latlng": [
+          48.873298,
+          2.296841
+        ],
+        "end_latlng": [
+          48.872359,
+          2.299673
+        ],
+        "elevation_profile": null,
+        "elevation_profiles": null,
+        "climb_category": 0,
+        "city": "Paris",
+        "state": "Paris",
+        "country": "France",
+        "private": false,
+        "hazardous": false,
+        "starred": false
+      },
+      "pr_rank": null,
+      "achievements": [],
+      "visibility": "everyone",
+      "kom_rank": null,
+      "hidden": false
+    },
+    {
+      "id": 3572460858540147126,
+      "resource_state": 2,
+      "name": "\u00c9glise Sprint",
+      "activity": {
+        "id": 21492236463,
+        "id_str": "21492236463",
+        "visibility": "everyone",
+        "resource_state": 1
+      },
+      "athlete": {
+        "id": 9693467,
+        "id_str": "9693467",
+        "resource_state": 1
+      },
+      "elapsed_time": 20,
+      "moving_time": 20,
+      "start_date": "2026-12-28T02:27:21Z",
+      "start_date_local": "2026-12-27T21:27:21Z",
+      "distance": 249.0,
+      "start_index": 1019,
+      "end_index": 1039,
+      "average_cadence": 99.3,
+      "device_watts": true,
+      "average_watts": 576.3,
+      "average_heartrate": 164.5,
+      "max_heartrate": 171.0,
+      "segment": {
+        "id": 41640670,
+        "resource_state": 2,
+        "name": "\u00c9glise Sprint",
+        "activity_type": "VirtualRide",
+        "distance": 249.0,
+        "average_grade": 0.0,
+        "maximum_grade": 0.7,
+        "elevation_high": 50.4,
+        "elevation_low": 50.2,
+        "start_latlng": [
+          48.872917,
+          2.321367
+        ],
+        "end_latlng": [
+          48.874934,
+          2.319884
+        ],
+        "elevation_profile": null,
+        "elevation_profiles": null,
+        "climb_category": 0,
+        "city": "Paris",
+        "state": "Paris",
+        "country": "France",
+        "private": false,
+        "hazardous": false,
+        "starred": false
+      },
+      "pr_rank": 1,
+      "achievements": [
+        {
+          "type_id": 3,
+          "type": "pr",
+          "rank": 1
+        }
+      ],
+      "visibility": "everyone",
+      "kom_rank": null,
+      "hidden": false
+    },
+    {
+      "id": 3572460858543903158,
+      "resource_state": 2,
+      "name": "Montmartre KOM",
+      "activity": {
+        "id": 21492236463,
+        "id_str": "21492236463",
+        "visibility": "everyone",
+        "resource_state": 1
+      },
+      "athlete": {
+        "id": 9693467,
+        "id_str": "9693467",
+        "resource_state": 1
+      },
+      "elapsed_time": 205,
+      "moving_time": 205,
+      "start_date": "2026-12-28T02:31:19Z",
+      "start_date_local": "2026-12-27T21:31:19Z",
+      "distance": 1229.7,
+      "start_index": 1257,
+      "end_index": 1462,
+      "average_cadence": 75.3,
+      "device_watts": true,
+      "average_watts": 283.9,
+      "average_heartrate": 174.1,
+      "max_heartrate": 182.0,
+      "segment": {
+        "id": 41640653,
+        "resource_state": 2,
+        "name": "Montmartre KOM",
+        "activity_type": "VirtualRide",
+        "distance": 1229.7,
+        "average_grade": 4.0,
+        "maximum_grade": 8.6,
+        "elevation_high": 112.4,
+        "elevation_low": 61.8,
+        "start_latlng": [
+          48.884273,
+          2.330553
+        ],
+        "end_latlng": [
+          48.886762,
+          2.340807
+        ],
+        "elevation_profile": null,
+        "elevation_profiles": null,
+        "climb_category": 0,
+        "city": "Paris",
+        "state": "Paris",
+        "country": "France",
+        "private": false,
+        "hazardous": false,
+        "starred": false
+      },
+      "pr_rank": null,
+      "achievements": [],
+      "visibility": "everyone",
+      "kom_rank": null,
+      "hidden": false
+    },
+    {
+      "id": 3572460858541469110,
+      "resource_state": 2,
+      "name": "Paris 2024 Road Race - Strava Challenge - Montmartre",
+      "activity": {
+        "id": 21492236463,
+        "id_str": "21492236463",
+        "visibility": "everyone",
+        "resource_state": 1
+      },
+      "athlete": {
+        "id": 9693467,
+        "id_str": "9693467",
+        "resource_state": 1
+      },
+      "elapsed_time": 188,
+      "moving_time": 188,
+      "start_date": "2026-12-28T02:31:44Z",
+      "start_date_local": "2026-12-27T21:31:44Z",
+      "distance": 1030.0,
+      "start_index": 1282,
+      "end_index": 1470,
+      "average_cadence": 75.1,
+      "device_watts": true,
+      "average_watts": 285.2,
+      "average_heartrate": 176.3,
+      "max_heartrate": 182.0,
+      "segment": {
+        "id": 35855084,
+        "resource_state": 2,
+        "name": "Paris 2024 Road Race - Strava Challenge - Montmartre",
+        "activity_type": "VirtualRide",
+        "distance": 1030.0,
+        "average_grade": 5.8,
+        "maximum_grade": 16.7,
+        "elevation_high": 126.7,
+        "elevation_low": 66.0,
+        "start_latlng": [
+          48.884298,
+          2.333204
+        ],
+        "end_latlng": [
+          48.886394,
+          2.341402
+        ],
+        "elevation_profile": null,
+        "elevation_profiles": null,
+        "climb_category": 0,
+        "city": "Paris",
+        "state": "Paris",
+        "country": "France",
+        "private": false,
+        "hazardous": false,
+        "starred": false
+      },
+      "pr_rank": null,
+      "achievements": [],
+      "visibility": "everyone",
+      "kom_rank": null,
+      "hidden": false
+    },
+    {
+      "id": 3572460858542953910,
+      "resource_state": 2,
+      "name": "Tchou Tchou Sprint",
+      "activity": {
+        "id": 21492236463,
+        "id_str": "21492236463",
+        "visibility": "everyone",
+        "resource_state": 1
+      },
+      "athlete": {
+        "id": 9693467,
+        "id_str": "9693467",
+        "resource_state": 1
+      },
+      "elapsed_time": 14,
+      "moving_time": 14,
+      "start_date": "2026-12-28T02:38:26Z",
+      "start_date_local": "2026-12-27T21:38:26Z",
+      "distance": 150.2,
+      "start_index": 1684,
+      "end_index": 1698,
+      "average_cadence": 75.4,
+      "device_watts": true,
+      "average_watts": 181.4,
+      "average_heartrate": 143.6,
+      "max_heartrate": 144.0,
+      "segment": {
+        "id": 41640647,
+        "resource_state": 2,
+        "name": "Tchou Tchou Sprint",
+        "activity_type": "VirtualRide",
+        "distance": 150.2,
+        "average_grade": -0.3,
+        "maximum_grade": 0.0,
+        "elevation_high": 59.0,
+        "elevation_low": 58.6,
+        "start_latlng": [
+          48.88275,
+          2.32264
+        ],
+        "end_latlng": [
+          48.882374,
+          2.320669
+        ],
+        "elevation_profile": null,
+        "elevation_profiles": null,
+        "climb_category": 0,
+        "city": "Paris",
+        "state": "Paris",
+        "country": "France",
+        "private": false,
+        "hazardous": false,
+        "starred": false
+      },
+      "pr_rank": null,
+      "achievements": [],
+      "visibility": "everyone",
+      "kom_rank": null,
+      "hidden": false
+    }
+  ],
+  "splits_metric": [
+    {
+      "distance": 1001.2,
+      "elapsed_time": 99,
+      "elevation_difference": -0.4,
+      "moving_time": 99,
+      "split": 1,
+      "average_speed": 10.11,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 136.59595959595958,
+      "pace_zone": 0
+    },
+    {
+      "distance": 1000.0,
+      "elapsed_time": 95,
+      "elevation_difference": -1.0,
+      "moving_time": 95,
+      "split": 2,
+      "average_speed": 10.53,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 145.2842105263158,
+      "pace_zone": 0
+    },
+    {
+      "distance": 1007.8,
+      "elapsed_time": 101,
+      "elevation_difference": 0.4,
+      "moving_time": 101,
+      "split": 3,
+      "average_speed": 9.98,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 148.12871287128712,
+      "pace_zone": 0
+    },
+    {
+      "distance": 997.9,
+      "elapsed_time": 109,
+      "elevation_difference": 9.0,
+      "moving_time": 109,
+      "split": 4,
+      "average_speed": 9.16,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 147.73394495412845,
+      "pace_zone": 0
+    },
+    {
+      "distance": 998.5,
+      "elapsed_time": 124,
+      "elevation_difference": 15.0,
+      "moving_time": 124,
+      "split": 5,
+      "average_speed": 8.05,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 163.28225806451613,
+      "pace_zone": 0
+    },
+    {
+      "distance": 1001.7,
+      "elapsed_time": 88,
+      "elevation_difference": -15.0,
+      "moving_time": 88,
+      "split": 6,
+      "average_speed": 11.38,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 151.0340909090909,
+      "pace_zone": 0
+    },
+    {
+      "distance": 1000.3,
+      "elapsed_time": 82,
+      "elevation_difference": -8.6,
+      "moving_time": 82,
+      "split": 7,
+      "average_speed": 12.2,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 150.96341463414635,
+      "pace_zone": 0
+    },
+    {
+      "distance": 999.0,
+      "elapsed_time": 97,
+      "elevation_difference": 0.8,
+      "moving_time": 97,
+      "split": 8,
+      "average_speed": 10.3,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 161.46391752577318,
+      "pace_zone": 0
+    },
+    {
+      "distance": 1003.3,
+      "elapsed_time": 91,
+      "elevation_difference": -1.2,
+      "moving_time": 91,
+      "split": 9,
+      "average_speed": 11.03,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 167.01098901098902,
+      "pace_zone": 0
+    },
+    {
+      "distance": 993.9,
+      "elapsed_time": 97,
+      "elevation_difference": 4.2,
+      "moving_time": 97,
+      "split": 10,
+      "average_speed": 10.25,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 167.50515463917526,
+      "pace_zone": 0
+    },
+    {
+      "distance": 1001.2,
+      "elapsed_time": 94,
+      "elevation_difference": 2.6,
+      "moving_time": 94,
+      "split": 11,
+      "average_speed": 10.65,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 169.79787234042553,
+      "pace_zone": 0
+    },
+    {
+      "distance": 1004.3,
+      "elapsed_time": 105,
+      "elevation_difference": 4.8,
+      "moving_time": 105,
+      "split": 12,
+      "average_speed": 9.56,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 171.0857142857143,
+      "pace_zone": 0
+    },
+    {
+      "distance": 995.0,
+      "elapsed_time": 111,
+      "elevation_difference": 9.0,
+      "moving_time": 111,
+      "split": 13,
+      "average_speed": 8.96,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 161.8918918918919,
+      "pace_zone": 0
+    },
+    {
+      "distance": 1004.8,
+      "elapsed_time": 180,
+      "elevation_difference": 41.0,
+      "moving_time": 180,
+      "split": 14,
+      "average_speed": 5.58,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 177.38333333333333,
+      "pace_zone": 0
+    },
+    {
+      "distance": 1000.6,
+      "elapsed_time": 88,
+      "elevation_difference": -20.6,
+      "moving_time": 88,
+      "split": 15,
+      "average_speed": 11.37,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 163.5,
+      "pace_zone": 0
+    },
+    {
+      "distance": 999.2,
+      "elapsed_time": 80,
+      "elevation_difference": -25.6,
+      "moving_time": 80,
+      "split": 16,
+      "average_speed": 12.49,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 151.175,
+      "pace_zone": 0
+    },
+    {
+      "distance": 994.7,
+      "elapsed_time": 99,
+      "elevation_difference": -3.6,
+      "moving_time": 99,
+      "split": 17,
+      "average_speed": 10.05,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 144.33333333333334,
+      "pace_zone": 0
+    },
+    {
+      "distance": 1000.6,
+      "elapsed_time": 99,
+      "elevation_difference": -9.0,
+      "moving_time": 99,
+      "split": 18,
+      "average_speed": 10.11,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 148.53535353535352,
+      "pace_zone": 0
+    },
+    {
+      "distance": 1000.5,
+      "elapsed_time": 95,
+      "elevation_difference": -2.8,
+      "moving_time": 95,
+      "split": 19,
+      "average_speed": 10.53,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 166.23157894736843,
+      "pace_zone": 0
+    },
+    {
+      "distance": 792.2,
+      "elapsed_time": 88,
+      "elevation_difference": 1.0,
+      "moving_time": 88,
+      "split": 20,
+      "average_speed": 9.0,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 174.76543209876544,
+      "pace_zone": 0
+    }
+  ],
+  "splits_standard": [
+    {
+      "distance": 1614.5,
+      "elapsed_time": 159,
+      "elevation_difference": -1.4,
+      "moving_time": 159,
+      "split": 1,
+      "average_speed": 10.15,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 139.66037735849056,
+      "pace_zone": 0
+    },
+    {
+      "distance": 1609.2,
+      "elapsed_time": 159,
+      "elevation_difference": 1.2,
+      "moving_time": 159,
+      "split": 2,
+      "average_speed": 10.12,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 147.24528301886792,
+      "pace_zone": 0
+    },
+    {
+      "distance": 1608.7,
+      "elapsed_time": 191,
+      "elevation_difference": 23.2,
+      "moving_time": 191,
+      "split": 3,
+      "average_speed": 8.42,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 156.95287958115182,
+      "pace_zone": 0
+    },
+    {
+      "distance": 1612.5,
+      "elapsed_time": 139,
+      "elevation_difference": -23.8,
+      "moving_time": 139,
+      "split": 4,
+      "average_speed": 11.6,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 150.28057553956833,
+      "pace_zone": 0
+    },
+    {
+      "distance": 1603.7,
+      "elapsed_time": 151,
+      "elevation_difference": 1.0,
+      "moving_time": 151,
+      "split": 5,
+      "average_speed": 10.62,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 159.76158940397352,
+      "pace_zone": 0
+    },
+    {
+      "distance": 1610.2,
+      "elapsed_time": 150,
+      "elevation_difference": 3.2,
+      "moving_time": 150,
+      "split": 6,
+      "average_speed": 10.73,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 166.42,
+      "pace_zone": 0
+    },
+    {
+      "distance": 1610.1,
+      "elapsed_time": 160,
+      "elevation_difference": 4.6,
+      "moving_time": 160,
+      "split": 7,
+      "average_speed": 10.06,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 170.33125,
+      "pace_zone": 0
+    },
+    {
+      "distance": 1609.4,
+      "elapsed_time": 170,
+      "elevation_difference": 6.0,
+      "moving_time": 170,
+      "split": 8,
+      "average_speed": 9.47,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 166.23529411764707,
+      "pace_zone": 0
+    },
+    {
+      "distance": 1615.8,
+      "elapsed_time": 239,
+      "elevation_difference": 36.0,
+      "moving_time": 239,
+      "split": 9,
+      "average_speed": 6.76,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 175.0753138075314,
+      "pace_zone": 0
+    },
+    {
+      "distance": 1606.5,
+      "elapsed_time": 131,
+      "elevation_difference": -35.8,
+      "moving_time": 131,
+      "split": 10,
+      "average_speed": 12.26,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 152.3053435114504,
+      "pace_zone": 0
+    },
+    {
+      "distance": 1612.1,
+      "elapsed_time": 164,
+      "elevation_difference": -8.6,
+      "moving_time": 164,
+      "split": 11,
+      "average_speed": 9.83,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 145.6951219512195,
+      "pace_zone": 0
+    },
+    {
+      "distance": 1606.4,
+      "elapsed_time": 146,
+      "elevation_difference": -6.8,
+      "moving_time": 146,
+      "split": 12,
+      "average_speed": 11.0,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 164.65753424657535,
+      "pace_zone": 0
+    },
+    {
+      "distance": 477.6,
+      "elapsed_time": 63,
+      "elevation_difference": 1.2,
+      "moving_time": 63,
+      "split": 13,
+      "average_speed": 7.58,
+      "average_grade_adjusted_speed": null,
+      "average_heartrate": 175.85714285714286,
+      "pace_zone": 0
+    }
+  ],
+  "laps": [
+    {
+      "id": 76671231936,
+      "resource_state": 2,
+      "name": "Lap 0",
+      "activity": {
+        "id": 21492236463,
+        "id_str": "21492236463",
+        "visibility": "everyone",
+        "resource_state": 1
+      },
+      "athlete": {
+        "id": 9693467,
+        "id_str": "9693467",
+        "resource_state": 1
+      },
+      "elapsed_time": 2022,
+      "moving_time": 2023,
+      "start_date": "2026-12-28T02:10:22Z",
+      "start_date_local": "2026-12-27T21:10:22Z",
+      "distance": 19796.7,
+      "average_speed": 9.79,
+      "max_speed": 16.12,
+      "lap_index": 0,
+      "split": 0,
+      "start_index": 0,
+      "end_index": 2022,
+      "total_elevation_gain": 103.2,
+      "average_cadence": 78.6,
+      "device_watts": true,
+      "average_watts": 211.9,
+      "average_heartrate": 159.1,
+      "max_heartrate": 182.0
+    }
+  ],
+  "photos": {
+    "primary": {
+      "unique_id": "936611a2-ba84-43ef-b3af-adf68df2e798",
+      "urls": {
+        "600": "https://dgtzuqphqg23d.cloudfront.net/tm4ulJ9uDY_9v5OO4ZbzVDKBGHMu58L7Sc6TRYE0nVw-768x480.jpg",
+        "100": "https://dgtzuqphqg23d.cloudfront.net/tm4ulJ9uDY_9v5OO4ZbzVDKBGHMu58L7Sc6TRYE0nVw-128x80.jpg"
+      },
+      "source": 1,
+      "media_type": 1
+    },
+    "use_primary_photo": true,
+    "count": 1
+  },
+  "stats_visibility": [
+    {
+      "type": "heart_rate",
+      "visibility": "everyone"
+    },
+    {
+      "type": "pace",
+      "visibility": "everyone"
+    },
+    {
+      "type": "power",
+      "visibility": "everyone"
+    },
+    {
+      "type": "speed",
+      "visibility": "everyone"
+    },
+    {
+      "type": "calories",
+      "visibility": "everyone"
+    },
+    {
+      "type": "weight_lifted",
+      "visibility": "everyone"
+    }
+  ],
+  "hide_from_home": false,
+  "sport_image_visibility": "everyone",
+  "embed_token": "0473cca8f31749098d330a9af2189c38fa81efae",
+  "available_zones": [
+    "heartrate",
+    "power"
+  ]
+}

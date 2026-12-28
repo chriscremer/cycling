@@ -8818,5 +8818,47 @@
     "normalized_power": 280.4715498361091,
     "tss": 54.36090923113059,
     "source": "cache"
+  },
+  {
+    "activity_id": 21344526196,
+    "date": "2026-12-14",
+    "name": "Zwift - Race: Stage 2 - ZRacing - Halo Series - Kaze Kicker (A)",
+    "device_name": "Zwift",
+    "external_id": "zwift-activity-2293104832250167344.fit",
+    "display_name": "2026-12-14 - Zwift - Race: Stage 2 - ZRacing - Halo Series - Kaze Kicker (A)",
+    "curve": [
+      726.4,
+      510.0,
+      388.51666666666665,
+      323.98333333333335,
+      283.3566666666667,
+      256.94666666666666,
+      249.55333333333334
+    ],
+    "moving_time": 1857.0,
+    "normalized_power": 256.2975549304565,
+    "tss": 37.649205828334715,
+    "source": "cache"
+  },
+  {
+    "activity_id": 21492236463,
+    "date": "2026-12-27",
+    "name": "Zwift - Race: Stage 3 - ZRacing - Halo Series - Crepe Escape (A)",
+    "device_name": "Zwift",
+    "external_id": "zwift-activity-2302795719968374832.fit",
+    "display_name": "2026-12-27 - Zwift - Race: Stage 3 - ZRacing - Halo Series - Crepe Escape (A)",
+    "curve": [
+      583.8,
+      466.9,
+      339.65,
+      316.26666666666665,
+      259.3066666666667,
+      251.66166666666666,
+      231.43
+    ],
+    "moving_time": 2022.0,
+    "normalized_power": 245.41964829446252,
+    "tss": 37.588483092862,
+    "source": "cache"
   }
 ]
